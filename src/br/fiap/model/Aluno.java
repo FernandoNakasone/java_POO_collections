@@ -16,6 +16,11 @@ public class Aluno {
         return String.format("RM:%d | Nome:%s | Curso:%s", rm, nome, curso);
     }
 
+    @Override
+    public int hashCode() {
+        return nome.hashCode();
+    }
+
     public int getRm() {
         return rm;
     }
